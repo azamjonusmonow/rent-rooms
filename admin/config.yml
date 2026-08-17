@@ -1,0 +1,78 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+publish_mode: simple
+locale: "en"
+
+collections:
+  - name: "site"
+    label: "Sayt sozlamalari"
+    files:
+      - name: "site"
+        label: "Umumiy ma'lumot"
+        file: "content/site.json"
+        fields:
+          - label: "Kompaniya"
+            name: "business"
+            widget: "object"
+            fields:
+              - { label: "Nom (birinchi qism)", name: "name", widget: "string" }
+              - { label: "Nom (ikkinchi qism)", name: "name_accent", widget: "string" }
+              - { label: "Kichik yorliq (masalan: Xadra, Toshkent)", name: "eyebrow", widget: "string" }
+              - { label: "Sarlavha 1-qator", name: "headline_line1", widget: "string" }
+              - { label: "Sarlavha ranglangan qismi", name: "headline_accent", widget: "string" }
+              - { label: "Sarlavha oxiri", name: "headline_end", widget: "string" }
+              - { label: "Tavsif matni (lead)", name: "lead", widget: "text" }
+              - { label: "Telefon (ko'rinadigan)", name: "phone_display", widget: "string" }
+              - { label: "Telefon (raqam, +belgisiz yozing)", name: "phone_href", widget: "string" }
+              - { label: "Telegram havolasi", name: "telegram_url", widget: "string" }
+              - { label: "Telegram nomi", name: "telegram_handle", widget: "string" }
+              - { label: "Instagram havolasi", name: "instagram_url", widget: "string" }
+              - { label: "Manzil", name: "address", widget: "string" }
+              - { label: "Footer tavsifi", name: "footer_desc", widget: "text" }
+              - { label: "Mualliflik huquqi matni", name: "copyright", widget: "string" }
+
+          - label: "Statistika (bosh sahifadagi raqamlar)"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Qiymat (masalan: 15)", name: "value", widget: "string" }
+              - { label: "Izoh", name: "label", widget: "string" }
+
+          - label: "Xona toifalari va narxlar"
+            name: "tiers"
+            widget: "list"
+            fields:
+              - { label: "Sig'im (masalan: 8–10 kishilik)", name: "cap", widget: "string" }
+              - { label: "Nomi", name: "name", widget: "string" }
+              - { label: "Tavsif", name: "desc", widget: "text" }
+              - { label: "Narx (masalan: 1 200 000 so'm)", name: "price", widget: "string" }
+
+          - label: "Jihozlar"
+            name: "amenities"
+            widget: "list"
+            fields:
+              - { label: "Nomi", name: "name", widget: "string" }
+              - { label: "Tavsif", name: "desc", widget: "string" }
+
+          - label: "Filiallar"
+            name: "branches"
+            widget: "list"
+            fields:
+              - { label: "Holati", name: "status", widget: "hidden", default: "active" }
+              - { label: "Filial nomi", name: "name", widget: "string" }
+              - { label: "Manzil", name: "address", widget: "string" }
+              - { label: "Xonalar soni", name: "rooms", widget: "string" }
+              - { label: "Sig'im (masalan: 8–20)", name: "capacity", widget: "string" }
+              - { label: "Qo'shimcha izoh", name: "note", widget: "string" }
+
+          - label: "\"Tez orada\" filial bloki"
+            name: "branch_soon_title"
+            widget: "string"
+          - label: "\"Tez orada\" filial matni"
+            name: "branch_soon_text"
+            widget: "text"

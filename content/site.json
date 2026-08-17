@@ -1,0 +1,62 @@
+{
+  "business": {
+    "name": "OXFORD",
+    "name_accent": "Rooms",
+    "eyebrow": "Xadra, Toshkent",
+    "headline_line1": "Darsingiz uchun",
+    "headline_accent": "tayyor xona",
+    "headline_end": ", bugundanoq.",
+    "lead": "15 ta jihozlangan o'quv xonasi — 8 kishilik kichik guruhdan 20 kishilik to'liq sinfgacha. Proyektor, doska, konditsioner va wifi — hammasi tayyor turibdi.",
+    "phone_display": "+998 99 110 75 22",
+    "phone_href": "+998991107522",
+    "telegram_url": "https://t.me/oxford_rooms",
+    "telegram_handle": "t.me/oxford_rooms",
+    "instagram_url": "https://instagram.com/oxford_rooms",
+    "address": "Toshkent shahri, Xadra MFY, Xadra ko'chasi",
+    "footer_desc": "Xadrada joylashgan o'quv xonalari ijarasi xizmati — guruhlar, kurslar va repetitorlar uchun.",
+    "copyright": "© 2026 OXFORD Rooms. Barcha huquqlar himoyalangan."
+  },
+  "stats": [
+    { "value": "15", "label": "ta o'quv xonasi" },
+    { "value": "8–20", "label": "kishilik sig'im" },
+    { "value": "1", "label": "filial, yana kutilmoqda" }
+  ],
+  "tiers": [
+    {
+      "cap": "8–10 kishilik",
+      "name": "Kichik studiya",
+      "desc": "Individual va kichik guruh darslari, repetitorlik uchun qulay.",
+      "price": "1 200 000 so'm"
+    },
+    {
+      "cap": "11–15 kishilik",
+      "name": "O'rta xona",
+      "desc": "Standart guruh darslari va kurslar uchun eng ko'p tanlanadigan format.",
+      "price": "1 350 000 so'm"
+    },
+    {
+      "cap": "16–20 kishilik",
+      "name": "Katta zal",
+      "desc": "To'liq sinf yoki intensiv kurslar uchun keng auditoriya.",
+      "price": "1 500 000 so'm"
+    }
+  ],
+  "amenities": [
+    { "name": "Proyektor", "desc": "Taqdimot va videolar uchun sifatli proyeksiya." },
+    { "name": "Yozuv taxtasi", "desc": "Har bir xonada keng doska va markerlar mavjud." },
+    { "name": "Konditsioner", "desc": "Yil davomida qulay harorat — issiqda ham, sovuqda ham." },
+    { "name": "Tezkor Wi-Fi", "desc": "Onlayn darslar va materiallarni yuklash uchun barqaror internet." }
+  ],
+  "branches": [
+    {
+      "status": "active",
+      "name": "OXFORD • Rooms — Xadra",
+      "address": "Toshkent shahri, Xadra MFY, Xadra ko'chasi",
+      "rooms": "15",
+      "capacity": "8–20",
+      "note": "6/7 hafta davomida ochiq"
+    }
+  ],
+  "branch_soon_title": "Navbatdagi filial",
+  "branch_soon_text": "Toshkentning boshqa hududida yangi filial ustida ishlanmoqda. Yangiliklardan xabardor bo'lish uchun Telegram kanalimizga qo'shiling."
+}
